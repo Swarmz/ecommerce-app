@@ -1,3 +1,8 @@
+# Rails Secrets
+api/config/master.key
+api/config/credentials/*.key
+api/config/credentials.yml.enc
+
 # Rails
 api/log/*.log
 api/tmp/*.lock
@@ -32,3 +37,6 @@ frontend/vite.log
 .Trashes
 ehthumbs.db
 Thumbs.db
+
+.gemini/
+gha-creds-*.json
